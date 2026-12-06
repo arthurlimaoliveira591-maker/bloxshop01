@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d18"><title>BloxShop01 — Marketplace</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="#"><span class="mark">B</span>BloxShop<span class="purple">01</span></a>
+<nav><a href="#catalogo">Produtos</a><a href="#categorias">Categorias</a></nav>
+<div class="actions"><button class="btn ghost" id="accountBtn">Entrar</button><button class="btn primary" id="announceBtn">＋ Anunciar</button></div>
+</header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">MARKETPLACE DIGITAL</div><h1>Seu próximo achado<br><span>começa aqui.</span></h1>
+<p>Descubra produtos digitais criativos ou publique seu próprio anúncio na BloxShop01.</p>
+<div class="hero-actions"><a class="btn primary big" href="#catalogo">Explorar produtos</a><button class="btn outline big" id="heroAnnounce">Quero anunciar</button></div>
+<div class="subline">Produtos criativos · Catálogo online · Sua vitrine digital</div></div>
+<div class="hero-art"><div class="ring"></div><div class="orb">BS</div><div class="float one">✦ CRIATIVIDADE</div><div class="float two">DIGITAL <b>01</b></div></div>
+</section>
+<section class="strip"><span>01　Catálogo online</span><span>02　Anúncios de vendedores</span><span>03　Sua conta</span></section>
+<section class="section" id="catalogo">
+<div class="section-head"><div><div class="eyebrow">VITRINE</div><h2>Explore os produtos</h2><p>Anúncios publicados na BloxShop01.</p></div>
+<input id="search" class="search" type="search" placeholder="⌕  Buscar produto..."></div>
+<div class="filters" id="categorias">
+<button class="filter active" data-cat="Todos">Todos</button><button class="filter" data-cat="Artes">Artes</button><button class="filter" data-cat="Wallpapers">Wallpapers</button><button class="filter" data-cat="Design">Design</button><button class="filter" data-cat="Outros">Outros</button>
+</div>
+<div class="grid" id="grid"><div class="loading">Carregando anúncios...</div></div>
+</section>
+<section class="banner"><div><div class="eyebrow">SUA VITRINE COMEÇA AQUI</div><h2>Tem algo criativo para mostrar?</h2><p>Entre na sua conta e publique seu anúncio.</p></div><button class="btn light" id="bannerAnnounce">Criar anúncio →</button></section>
+</main>
+<footer><div class="brand"><span class="mark">B</span>BloxShop<span class="purple">01</span></div><p>Marketplace independente de produtos digitais criativos.</p><a href="https://instagram.com/Blox_Shop_01" target="_blank" rel="noopener">@Blox_Shop_01 no Instagram ↗</a>
+<small>© 2026 BloxShop01. Não afiliada à Roblox ou Blox Fruits. Não anuncie contas, senhas, acessos, itens obtidos por fraude ou produtos que violem regras de plataformas.</small></footer>
+<div class="backdrop hidden" id="backdrop"><section class="modal" role="dialog" aria-modal="true"><button class="close" id="close">×</button><div id="modalBody"></div></section></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>

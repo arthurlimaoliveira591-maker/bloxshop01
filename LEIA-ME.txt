@@ -1,0 +1,33 @@
+BLOXSHOP01 — MARKETPLACE COM BACKEND NETLIFY
+
+Este pacote contém:
+- Site responsivo com catálogo e pesquisa.
+- Netlify Identity para cadastro/login.
+- Netlify Function para listar, criar e excluir anúncios.
+- Netlify Blobs para armazenamento online compartilhado.
+- Verificação de usuário no servidor e regra para cada vendedor excluir apenas os próprios anúncios.
+
+IMPORTANTE SOBRE A PUBLICAÇÃO:
+Este projeto precisa ser publicado como projeto Netlify com build e Functions.
+Não use apenas o botão de upload manual de arquivos estáticos/drag-and-drop, porque isso pode não instalar dependências nem publicar Functions.
+
+Caminho recomendado:
+1. Coloque estes arquivos em um repositório GitHub.
+2. No Netlify, escolha Add new project > Import an existing project e conecte o repositório.
+3. Build command: npm install
+4. Publish directory: .
+5. Functions directory: netlify/functions (já configurado no netlify.toml).
+6. Depois que o primeiro deploy terminar, habilite Identity nas configurações do projeto.
+7. Em Identity > Registration, configure o cadastro como aberto e ative confirmação de e-mail.
+8. Faça um novo deploy após conectar Identity.
+
+O backend usa o contexto de identidade que o Netlify injeta nas Functions. As operações de criação e exclusão exigem usuário autenticado. A listagem é pública.
+Os anúncios são armazenados no Netlify Blobs.
+
+LIMITAÇÕES:
+- Não há checkout, pagamento, chat, entrega automática, upload de imagens nem sistema de disputa.
+- O vendedor e o comprador precisam combinar a entrega com segurança; não publique dados pessoais.
+- Antes de aceitar pagamentos ou operar vendas, peça ajuda a um responsável adulto.
+- Não anuncie contas, senhas, acessos, itens obtidos por fraude ou conteúdo que viole regras de plataformas.
+
+Instagram: https://instagram.com/Blox_Shop_01
